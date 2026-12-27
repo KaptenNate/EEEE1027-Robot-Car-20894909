@@ -1,8 +1,8 @@
 # EEEE1027 Multi-Sensor Line-Following Robot Car
 
 **Students:**
-  Nathan Wesley Goh Tsu Kien - 2084909
-  Mohamed Majdaoui - 20888623
+  Nathan Wesley Goh Tsu Kien (2084909)
+  Mohamed Majdaoui (20888623)
   
 **Module:** EEEE1027 — Applied Electrical and Electronic Engineering Construction Project  
 **Institution:** University of Nottingham Malaysia  
