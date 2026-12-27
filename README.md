@@ -29,12 +29,12 @@ Arduino Uno (ATmega328P) autonomous line-following robot car developed for Proje
 | `A4, A5` | MPU-6050 `SDA`, `SCL` | I²C address `0x68`, 400 kHz |
 
 ## Key Parameters
-- **Encoder calibration:** `k = 1.97 pulses/cm` (0.51 cm resolution; 20-slot disc, 32 mm wheel diameter)
+- **Encoder calibration:** `k = 1.97 pulses/cm` (0.51 cm resolution; 20-slot disc, 65 mm wheel diameter)
 - **Straight-line speeds:** Left `80`, Right `110` (0–255 scale, software PWM at 200 Hz)
 - **Timed stop:** `280 cm` (≈ 552 pulses) for `3 s`
 - **Obstacle stop:** `< 15 cm` (2 consecutive readings), resume after `0.5 s` clear
 - **Ramp & 360° turn:** Accelerometer tilt threshold `> 8°` (top `< 4°`), `4 s` stop, gyro cut-off at `345°` (15° coast compensation)
-- **Power supply:** 6 × AA NiMH battery pack (7.2 V, 2000 mAh)
+- **Power supply:** 2 x 3.7 V, 2000 mAh
 
 ## Upload Note
 Disconnect the HC-05 Bluetooth module from `D0`/`D1` before uploading sketches via USB.
